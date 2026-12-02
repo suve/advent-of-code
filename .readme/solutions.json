@@ -1,7 +1,7 @@
 {
 	"2026": [
 		"ids.c", "ids.c",
-		"waypoints.rs", null,
+		"waypoints.rs", "waypoints.rs",
 		null, null,
 		null, null,
 		null, null,
